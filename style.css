@@ -1,0 +1,128 @@
+.img {
+    width: 1440px;
+    height: 400px;
+    background-image: url(/assets/images/background-pattern-desktop.svg);
+    background-repeat: no-repeat;
+}
+
+body {
+    width: 1420px;
+    background-color: hsl(275, 100%, 97%);
+}
+
+h1, img.imgFerst {
+    display: inline-block;
+    margin: 40px 15px;
+}
+
+h1 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 700;
+    position: absolute;
+    font-size: 70PX;
+    color: hsl(292, 42%, 14%);
+    top: 0;
+}
+/* ============================================ */
+
+div.grop {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+
+img.imgOne {
+    src: url(/assets/images/icon-minus.svg);
+}
+
+/* ============================================ */
+
+
+/* ____________________________________________ */
+p {
+    font-family: "Work Sans", sans-serif;
+    font-size: 16px;
+}
+
+p.Questions {
+    font-weight: 600;
+}
+
+p.Questions:hover {
+    color:fuchsia;
+}
+
+
+p.answer {
+    font-weight: 400;
+    color: hsl(292, 16%, 49%);
+}
+
+p.answer {
+    display: none;
+}
+
+
+
+p.block {
+    display:block;
+}
+
+
+
+/* ____________________________________________ */
+
+.The-mosque {
+    background-color: white;
+    width: 550px;
+    position: relative;
+    margin: -230px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+hr {
+    background-color: #ddd;
+    height: 1px;
+    border: 0;
+}
+
+
+/* /////////////////////////////////// */
+
+@media screen and (max-width: 375px) {
+
+    .The-mosque {
+            background-color: white;
+                width: 250px;
+                position: absolute;
+                margin: -290px 32px ;
+                padding: 25px;
+                border-radius: 15px;
+    }
+
+    p.Questions {
+        font-weight: 400PX;
+        width: 70%;
+    }
+
+    h1,
+    img.imgFerst {
+        margin: 20px 10px;
+    }
+
+    h1 {
+        font-weight: 600;
+        font-size: 50PX;
+        top: 15PX;
+    }
+
+    .img {
+        background-image: url(/assets/images/background-pattern-mobile.svg);
+    }
+
+}
+
+
+
